@@ -1,0 +1,56 @@
+
+    <html>
+    <head>
+        <title>Quality Audit Report: GSE4668</title>
+        <style>
+            body { font-family: Arial, sans-serif; margin: 40px; }
+            h1, h2 { color: #2c3e50; }
+            .pass { color: green; font-weight: bold; }
+            .warning { color: orange; font-weight: bold; }
+            .fail { color: red; font-weight: bold; }
+            .card { border: 1px solid #ddd; padding: 20px; border-radius: 5px; margin-bottom: 20px; }
+            img { max-width: 100%; height: auto; border: 1px solid #ccc; }
+        </style>
+    </head>
+    <body>
+        <h1>Quality Audit Report for GSE4668</h1>
+        
+        <div class="card">
+            <h2>Missing Values</h2>
+            <p>Status: <span class="pass">PASS</span></p>
+            <ul>
+                <li>Total Missing: 0</li>
+                <li>Percent Missing: 0.00%</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Duplicate Samples</h2>
+            <p>Status: <span class="pass">PASS</span></p>
+            <ul>
+                <li>Duplicate Count: 0</li>
+            </ul>
+        </div>
+        
+        <div class="card">
+            <h2>Low Variance Genes Filtering</h2>
+            <p>Filtered bottom 10.0%</p>
+            <ul>
+                <li>Genes Removed: 2229</li>
+                <li>Genes Retained: 20054</li>
+            </ul>
+        </div>
+
+        <div class="card">
+            <h2>Outlier Detection (PCA + Isolation Forest)</h2>
+            <p>Status: <span class="warning">WARNING</span></p>
+            <ul>
+                <li>Outlier Count: 2</li>
+            </ul>
+            <p><strong>PCA Scatter Plot:</strong></p>
+            <img src="pca_plot.png" alt="PCA Plot">
+        </div>
+        
+    </body>
+    </html>
+    
