@@ -11,6 +11,7 @@ __pycache__/
 # Project Outputs
 output/
 test_output/
+demo_output/
 
 # IDE settings
 .vscode/
